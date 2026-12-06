@@ -1,3 +1,2 @@
-# Remote Library 
-![Uploading image.png…]()
-"Sua noi dung tren may tinh" 
+# Remote Library
+Sua noi dung tren may tinh
